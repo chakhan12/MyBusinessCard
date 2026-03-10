@@ -24,7 +24,7 @@ namespace MyBusinessCard
             var psi = new System.Diagnostics.ProcessStartInfo
             {
                 FileName = "https://github.com/chakhan12",
-                UseShellExecute = true // 이게 핵심입니다!
+                UseShellExecute = true
             };
 
             System.Diagnostics.Process.Start(psi);
